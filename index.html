@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rendu Projet Audiovisuel — Bloc 3 (JRI)</title>
+    <style>
+        :root {
+            --bg-color: #f4f6f9;
+            --card-bg: #ffffff;
+            --primary: #1e293b;
+            --accent: #2563eb;
+            --text: #334155;
+            --border: #e2e8f0;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: var(--primary);
+            color: #ffffff;
+            padding: 2.5rem 1.5rem;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2rem;
+            letter-spacing: -0.5px;
+        }
+        header p {
+            margin: 0.5rem 0 0;
+            color: #94a3b8;
+            font-size: 1.1rem;
+        }
+        main {
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        section {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 1.8rem;
+            margin-bottom: 1.8rem;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.03);
+        }
+        h2 {
+            color: var(--primary);
+            margin-top: 0;
+            border-bottom: 2px solid var(--accent);
+            padding-bottom: 0.5rem;
+            font-size: 1.4rem;
+        }
+        h3 {
+            color: var(--primary);
+            margin-top: 1.5rem;
+            font-size: 1.1rem;
+        }
+        .video-box {
+            background-color: #f8fafc;
+            border: 2px dashed #cbd5e1;
+            border-radius: 6px;
+            padding: 2rem;
+            text-align: center;
+            margin-top: 1rem;
+        }
+        .btn {
+            display: inline-block;
+            background-color: var(--accent);
+            color: #ffffff;
+            text-decoration: none;
+            padding: 0.75rem 1.5rem;
+            border-radius: 6px;
+            font-weight: 600;
+            margin-top: 0.5rem;
+            transition: background 0.2s;
+        }
+        .btn:hover {
+            background-color: #1d4ed8;
+        }
+        ul {
+            padding-left: 1.2rem;
+        }
+        li {
+            margin-bottom: 0.5rem;
+        }
+        .placeholder {
+            color: #64748b;
+            font-style: italic;
+        }
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            color: #64748b;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>[Titre de ton reportage JRI]</h1>
+        <p>Bloc 3 — Projet audiovisuel | Rendu final du 17/12</p>
+    </header>
+
+    <main>
+
+        <!-- 1. LA VIDÉO -->
+        <section id="video">
+            <h2>1. Le reportage vidéo (PAD)</h2>
+            <p>Durée : [ex. 3 min 35] (hors générique) — Format : 16/9 — Audio : Stéréo 48 kHz / 24 bits.</p>
+            
+            <div class="video-box">
+                <p>Visionner le sujet final en ligne :</p>
+                <!-- Remplace le # par le lien YouTube, Vimeo ou Google Drive de ta vidéo -->
+                <a href="#" target="_blank" class="btn">▶ Regarder la vidéo</a>
+            </div>
+        </section>
+
+        <!-- 2. LA NOTE D'INTENTION -->
+        <section id="intention">
+            <h2>2. Note d'intention</h2>
+            <p class="placeholder">
+                [Rédige ici ton texte : explique le choix de ton sujet local (information, association ou profil), l'angle éditorial retenu, le traitement narratif ainsi que les choix d'ambiance sonore et de voix off.]
+            </p>
+        </section>
+
+        <!-- 3. LA CONFIGURATION TECHNIQUE -->
+        <section id="technique">
+            <h2>3. Configuration technique & Chaîne de fabrication</h2>
+            
+            <h3>Matériel engagé et paramétrage</h3>
+            <ul>
+                <li><strong>Caméra :</strong> [Sony a6700, résolution 1080p/4K, cadence 25 ips, profil d'image, balance des blancs]</li>
+                <li><strong>Prise de son directe (ITV) :</strong> [micro cravate ou canon, enregistreur, réglage 48 kHz - 24 bits entre -20 et -12 db]</li>
+                <li><strong>Ambiance stéréophonique & Voix off :</strong> [Matériel utilisé pour l'ambiance stéréo et l'enregistrement de la voix off]</li>
+                <li><strong>Post-production (Montage & Mixage) :</strong> [Adobe Première pro, points de montage, mixage PAD entre -40 dBFS et -6 dBFS, voix autour de -12 dBFS]</li>
+            </ul>
+
+            <h3>Équipe et collaborateurs</h3>
+            <p class="placeholder">
+                Avec l'aide Patrice Marzin à la perche pour le son
+            </p>
+
+            <h3>Schéma synoptique & Installation</h3>
+            <p class="placeholder">
+                [Tu peux insérer ici une image de ton schéma synoptique ou des photos de ton tournage en utilisant la balise &lt;img src="nom-du-fichier.jpg" alt="Schéma synoptique" style="max-width:100%;"&gt;]
+            </p>
+        </section>
+
+        <!-- 4. LES AUTORISATIONS DE DIFFUSION -->
+        <section id="autorisations">
+            <h2>4. Autorisations de diffusion</h2>
+            <p>Toutes les personnes filmées et enregistrées ont signé une autorisation de droit à l'image et à la voix :</p>
+            <ul>
+                <!-- Place tes fichiers PDF dans le même dossier que index.html et mets leur nom exact dans href -->
+                <li><a href="autorisation-intervenant-1.pdf" target="_blank">Télécharger l'autorisation de [Nom de l'intervenant 1] (PDF)</a></li>
+                
+            </ul>
+        </section>
+
+    </main>
+
+    <footer>
+        Projet Audiovisuel — Bloc 3 | Neven Chartier étudiant à Cian
+    </footer>
+
+</body>
+</html>
